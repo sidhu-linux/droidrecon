@@ -1,0 +1,32 @@
+{
+  "tool": "DroidRecon",
+  "version": "0.1.0",
+  "device": {
+    "platform": "Android-16-aarch64-64bit",
+    "system": "Android",
+    "machine": "aarch64",
+    "python_version": "3.14.10",
+    "android_release": "16",
+    "manufacturer": "vivo",
+    "model": "V2446",
+    "android_sdk": "36",
+    "termux": true,
+    "collected_at": "2026-12-11T12:47:24.173984+00:00"
+  },
+  "package_inventory": {
+    "available": false,
+    "count": 0,
+    "packages": [],
+    "note": "Android package listing is unavailable in this environment."
+  },
+  "network": {
+    "hostname": "localhost",
+    "addresses": {
+      "localhost": [
+        "127.0.0.1"
+      ]
+    },
+    "dns_resolvers": [],
+    "note": "Android may hide interface details from unprivileged applications."
+  }
+}

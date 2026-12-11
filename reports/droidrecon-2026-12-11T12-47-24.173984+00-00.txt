@@ -1,0 +1,15 @@
+DROIDRECON SECURITY INVENTORY
+================================
+Platform: Android-16-aarch64-64bit
+Android release: 16
+Manufacturer: vivo
+Model: V2446
+Termux detected: True
+
+Package inventory available: False
+Package count: 0
+
+Hostname: localhost
+DNS resolvers: Unavailable
+
+Review this report before sharing; it may contain device/network details.
